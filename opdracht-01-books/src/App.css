@@ -1,4 +1,25 @@
-article{
+/* ===== Layout ===== */
+.layout{
+  width: 80vw;
+  margin: 0 auto;
+}
+
+/* ===== Header ===== */
+.ul{
+  display: flex;
+  flex-direction: row;
+  gap: 5rem;
+  margin-bottom: 3rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.ul li{
+  list-style: none;
+}
+
+/* ===== Books ===== */
+.BookList article{
   display: flex;
   flex-direction: column;
   align-items: center;
