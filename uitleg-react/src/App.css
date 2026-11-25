@@ -1,0 +1,15 @@
+.rood{
+  color: red;
+  text-decoration: none;  
+  gap: 2rem;
+  display: flex;
+}
+
+.rood a{
+  list-style: none;
+  text-decoration: none;
+  color: yellow;
+  background: red;
+  border-radius: 9px;
+  padding: .5rem 1rem;
+}
