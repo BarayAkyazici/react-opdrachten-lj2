@@ -15,7 +15,7 @@ const BookList = () => {
             />
             <Book 
                 title="Fairy Tale"
-                author="Stephen King"
+                author="S   tephen King"
                 image="/public/images/book-3.png"
             />
         </div>
