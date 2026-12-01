@@ -9,8 +9,9 @@ function App() {
       <h1>Hello world</h1>
       <Movie/>
       <NavBar/>
+      <ProductList/>
     </>
   )
 }
 
-export default App
+export default App;
