@@ -5,11 +5,11 @@ const Clock = () => {
     
     useEffect(() => {
         const id = setInterval(() => {
-            
+            setcurrentTime(new Date());
         }, 1000);
 
         return () => clearInterval(id);
-    });
+    }, []);
     
     return ( 
         <p>{currentTime.toLocaleTimeString()}</p> 
