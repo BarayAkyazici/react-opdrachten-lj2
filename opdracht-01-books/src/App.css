@@ -1,11 +1,12 @@
+
 /* ===== Layout ===== */
-.layout{
+.layout {
   width: 80vw;
   margin: 0 auto;
 }
 
 /* ===== Header ===== */
-.ul{
+.ul {
   display: flex;
   flex-direction: row;
   gap: 5rem;
@@ -14,12 +15,12 @@
   justify-content: center;
 }
 
-.ul li{
+.ul li {
   list-style: none;
 }
 
 /* ===== Books ===== */
-.BookList article{
+.booklist article {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -32,25 +33,26 @@
   border-radius: 20px;
 }
 
-.BookList article img{
+.booklist article img {
   object-fit: contain;
   width: 50%;
   height: 50%;
 }
 
-.BookList article div{
-  line-height: .5;
+.booklist article div {
+  line-height: 0.5;
   place-items: center;
 }
 
-.BookList{
+.booklist {
   display: flex;
   flex-direction: row;
+  gap: 2rem;
   align-items: center;
   justify-content: space-evenly;
 }
 
-.BookList h2{
+.booklist h2 {
   line-height: 1;
   text-align: center;
 }
