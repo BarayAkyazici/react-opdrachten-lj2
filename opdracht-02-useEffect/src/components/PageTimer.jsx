@@ -11,7 +11,7 @@ const PageTimer = () => {
         return () => {
             clearInterval(interval)
         }
-    }, );
+    }, []);
 
     useEffect(() =>{
         document.title = `Je bent er al ${seconds} seconden!`
